@@ -96,3 +96,4 @@ C:\Projects\rocket-tickets\app\RocketTickets\obj\Debug\net10.0\compressed\0st1gy
 C:\Projects\rocket-tickets\app\RocketTickets\obj\Debug\net10.0\compressed\hqab6dbl05-{0}-xvp3kq03qx-xvp3kq03qx.gz
 C:\Projects\rocket-tickets\app\RocketTickets\obj\Debug\net10.0\compressed\vz0k2765km-{0}-sejl45xvog-sejl45xvog.gz
 C:\Projects\rocket-tickets\app\RocketTickets\obj\Debug\net10.0\compressed\c1w3zw57ui-{0}-t1cqhe9u97-t1cqhe9u97.gz
+C:\Projects\rocket-tickets\app\RocketTickets\obj\Debug\net10.0\RocketTickets.csproj.AssemblyReference.cache

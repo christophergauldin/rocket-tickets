@@ -9,4 +9,6 @@ public class Ticket
     public string Description { get; set; } = string.Empty;
 
     public string Status { get; set; } = "Open";
+
+    public DateTime CreatedDate { get; set; } = DateTime.UtcNow;
 }
