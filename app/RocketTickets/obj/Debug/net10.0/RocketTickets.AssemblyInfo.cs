@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RocketTickets")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3fbf26ed22017481ba4664b183781eb7d87f4fed")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c0a727a9a9ac11bd574f9610b46c549e95fbfff0")]
 [assembly: System.Reflection.AssemblyProductAttribute("RocketTickets")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RocketTickets")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
