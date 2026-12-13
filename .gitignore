@@ -1,0 +1,14 @@
+# .NET build output
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Local secrets
+**/appsettings.Local.json
+**/appsettings.Development.local.json
+
+# Temporary Azure configuration
+/github-oidc.json

@@ -1,0 +1,28 @@
+@model RocketTickets.Models.Ticket
+
+<h1>Create Ticket</h1>
+
+<form asp-action="Create" method="post">
+    <div>
+        <label asp-for="Title"></label>
+        <input asp-for="Title" />
+    </div>
+
+    <div>
+        <label asp-for="Description"></label>
+        <input asp-for="Description" />
+    </div>
+
+    <div>
+        <label asp-for="Status"></label>
+        <input asp-for="Status" value="Open" />
+    </div>
+
+    <br />
+
+    <button type="submit">Create Ticket</button>
+</form>
+
+<p>
+    <a asp-action="Index">Back to Tickets</a>
+</p>
