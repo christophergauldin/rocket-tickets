@@ -1,10 +1,36 @@
-﻿namespace RocketTickets.Tests;
+﻿using RocketTickets.Models;
+using Xunit;
 
-public class UnitTest1
+namespace RocketTickets.Tests;
+
+public class TicketTests
 {
     [Fact]
-    public void Test1()
+    public void NewTicket_ShouldHaveOpenStatus()
     {
+        // Arrange and Act
+        var ticket = new Ticket
+        {
+            Title = "Printer Offline",
+            Description = "User cannot print"
+        };
 
+        // Assert
+        Assert.Equal("Open", ticket.Status);
+    }
+
+    [Fact]
+    public void Ticket_ShouldStoreTitleAndDescription()
+    {
+        // Arrange
+        var ticket = new Ticket
+        {
+            Title = "VPN Access",
+            Description = "User needs VPN access"
+        };
+
+        // Assert
+        Assert.Equal("VPN Access", ticket.Title);
+        Assert.Equal("User needs VPN access", ticket.Description);
     }
 }
